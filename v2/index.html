@@ -145,8 +145,8 @@ h1 .ul path{animation:draw 1.2s 1.2s ease forwards;stroke-dashoffset:400}@keyfra
 @media(max-width:860px){.lv{grid-template-columns:1fr}.lv .pv{position:relative;top:0}}
 
 .jr{height:520vh;position:relative;background:var(--g2);color:#fff}
-.jr .pin{position:sticky;top:0;height:100vh;overflow:hidden;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:40px;padding:0 max(20px,calc((100vw - 1180px)/2))}
-.jr .ph2{position:relative;height:78vh;border-radius:32px;overflow:hidden}
+.jr .pin{position:sticky;top:0;height:100vh;overflow:hidden;display:flex;align-items:flex-end;padding:0 max(20px,calc((100vw - 1180px)/2)) 9vh}
+.jr .ph2{position:absolute;inset:0;z-index:0}.jr .ph2:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(6,53,42,.88) 0%,rgba(6,53,42,.45) 40%,transparent 70%),linear-gradient(0deg,rgba(6,53,42,.6),transparent 40%)}.jr .txt{position:relative;z-index:2;max-width:560px}
 .jr .ph2 img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.08);transition:opacity .7s,transform 1.2s}
 .jr .ph2 img.on{opacity:1;transform:scale(1)}
 .jr .age{font-size:clamp(90px,14vw,210px);font-weight:900;letter-spacing:-.06em;line-height:.85;color:var(--l)}
@@ -157,7 +157,7 @@ h1 .ul path{animation:draw 1.2s 1.2s ease forwards;stroke-dashoffset:400}@keyfra
 .jr .bar{display:flex;gap:8px;margin-top:34px}.jr .bar i{flex:1;height:4px;border-radius:4px;background:rgba(255,255,255,.18);overflow:hidden;position:relative}
 .jr .bar i b{position:absolute;inset:0;background:var(--l);transform:scaleX(0);transform-origin:left}
 .jr .steps{display:flex;gap:8px;margin-top:12px;font-family:"JetBrains Mono",monospace;font-size:11px;text-transform:uppercase;opacity:.7}.jr .steps span{flex:1}
-@media(max-width:860px){.jr .pin{grid-template-columns:1fr;align-content:center;gap:18px}.jr .ph2{height:46vh}.jr .steps{display:none}}
+@media(max-width:860px){.jr .pin{grid-template-columns:1fr;align-content:center;gap:18px}.jr .txt{max-width:100%}.jr .steps{display:none}}
 @media(max-width:860px){.grid4{grid-template-columns:repeat(2,1fr)}.pil,.split,.panel{grid-template-columns:1fr}.big{font-size:80px}.cur{display:none}section{padding:80px 0}.amor,.cta{margin:0;border-radius:28px}.cd div{min-width:0;flex:1}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv,.word{opacity:1;transform:none}}
 </style>
